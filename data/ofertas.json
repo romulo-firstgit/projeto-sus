@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "nome": "Mutirão de Catarata",
+        "vagas": 50,
+        "detalhes": "Triagem no sábado."
+    },
+    {
+        "id": 2,
+        "nome": "Vacinação Drive-Thru",
+        "vagas": 200,
+        "detalhes": "Gripe e Covid-19."
+    },
+    {
+        "id": 3,
+        "nome": "Odonto Corujão",
+        "vagas": 30,
+        "detalhes": "Atendimento até as 23h."
+    },
+    {
+        "id": 4,
+        "nome": "Exame de Mamografia",
+        "vagas": 40,
+        "detalhes": "Mulheres acima de 40 anos."
+    },
+    {
+        "id": 5,
+        "nome": "Check-up do Homem",
+        "vagas": 60,
+        "detalhes": "Novembro Azul antecipado."
+    },
+    {
+        "id": 6,
+        "nome": "Pediatria Preventiva",
+        "vagas": 25,
+        "detalhes": "Avaliação de crescimento."
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "unidade": "UBS Alvorada",
+        "positivo": "Equipe médica completa",
+        "negativo": "Falta de insumos odontológicos"
+    },
+    {
+        "id": 2,
+        "unidade": "UPA Zona Norte",
+        "positivo": "Atendimento rápido na triagem",
+        "negativo": "Alta demanda de leitos de observação"
+    },
+    {
+        "id": 3,
+        "unidade": "Hospital Regional",
+        "positivo": "Centro cirúrgico moderno",
+        "negativo": "Fila de espera para exames de imagem"
+    },
+    {
+        "id": 4,
+        "unidade": "UBS Central",
+        "positivo": "Excelente farmácia popular",
+        "negativo": "Estrutura física antiga"
+    },
+    {
+        "id": 5,
+        "unidade": "Pronto Socorro Sul",
+        "positivo": "Segurança e organização",
+        "negativo": "Déficit de técnicos de enfermagem"
+    },
+    {
+        "id": 6,
+        "unidade": "Centro de Especialidades",
+        "positivo": "Fisioterapia excelente",
+        "negativo": "Agendamento telefônico instável"
+    }
+]

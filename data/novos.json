@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "item": "UPA Central",
+        "desc": "Nova unidade inaugurada.",
+        "foto": "https://santacasalorena.org.br/arquivos/noticia/2023/05/santa-casa-de-lorena-abre-as-portas-do-novo-pronto-socorro-infantil-e-obstetrico-sus.png"
+    },
+    {
+        "id": 2,
+        "item": "Tomógrafo Computadorizado",
+        "desc": "Alta resolução para o hospital base.",
+        "foto": "https://www.lorena.sp.gov.br/wordpress/wp-content/uploads/2020/06/Pronto-Socorro.png"
+    },
+    {
+        "id": 3,
+        "item": "Medicamento X (Diabetes)",
+        "desc": "Nova incorporação ao catálogo.",
+        "foto": "https://santacasalorena.org.br/arquivos/noticia/2023/05/santa-casa-de-lorena-abre-as-portas-do-novo-pronto-socorro-infantil-e-obstetrico-sus.png"
+    },
+    {
+        "id": 4,
+        "item": "UBS Vila Nova",
+        "desc": "Foco em saúde da família.",
+        "foto": "https://www.lorena.sp.gov.br/wordpress/wp-content/uploads/2020/06/Pronto-Socorro.png"
+    },
+    {
+        "id": 5,
+        "item": "Ambulância UTI Móvel",
+        "desc": "Suporte avançado de vida.",
+        "foto": "https://santacasalorena.org.br/arquivos/noticia/2023/05/santa-casa-de-lorena-abre-as-portas-do-novo-pronto-socorro-infantil-e-obstetrico-sus.png"
+    },
+    {
+        "id": 6,
+        "item": "Aparelho de Raio-X Digital",
+        "desc": "Resultados em tempo real.",
+        "foto": "https://www.lorena.sp.gov.br/wordpress/wp-content/uploads/2020/06/Pronto-Socorro.png"
+    }
+]
